@@ -32,6 +32,13 @@ function(_recipe_quickjs-ng_source)
       "QJS_ENABLE_INSTALL" "ON"
       "CMAKE_POLICY_VERSION_MINIMUM" "3.5"
   )
+  if(CL_INSTALL_PREFIX)
+    return()
+  endif()
+
+  if(TARGET qjs AND NOT TARGET deps::quickjs-ng)
+    add_library(deps::quickjs-ng ALIAS qjs)
+  endif()
 endfunction()
 
 function(_recipe_quickjs-ng_latest)
