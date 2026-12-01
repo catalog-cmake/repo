@@ -48,6 +48,8 @@ set(CATALOG_RECIPES
 
   lua:recipes/lua.cmake
   luajit:recipes/luajit.cmake
+  quickjs:recipes/quickjs.cmake
+  quickjs-ng:recipes/quickjs-ng.cmake
   sol2:recipes/sol2.cmake
 
   cjson:recipes/cjson.cmake
@@ -182,6 +184,8 @@ set(CATALOG_DESCRIPTIONS
   "imgui_glfw:Dear ImGui backend for GLFW"
   "lua:Lua scripting language"
   "luajit:Just-in-time compiler for Lua"
+  "quickjs:Small embeddable JavaScript engine by Fabrice Bellard"
+  "quickjs-ng:Actively maintained fork of QuickJS, a small embeddable JavaScript engine"
   "sol2:C++ and Lua binding library"
   "cjson:Ultralightweight JSON parser in C"
   "nlohmann_json:JSON for Modern C++"
