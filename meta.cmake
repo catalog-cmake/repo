@@ -57,6 +57,7 @@ set(CATALOG_RECIPES
   rapidjson:recipes/rapidjson.cmake
   jsoncpp:recipes/jsoncpp.cmake
   simdjson:recipes/simdjson.cmake
+  yyjson:recipes/yyjson.cmake
   yaml-cpp:recipes/yaml-cpp.cmake
   rapidyaml:recipes/rapidyaml.cmake
 
@@ -192,6 +193,7 @@ set(CATALOG_DESCRIPTIONS
   "rapidjson:Fast JSON parser and generator for C++"
   "jsoncpp:C++ JSON library"
   "simdjson:Gigabytes per second JSON parsing"
+  "yyjson:High performance JSON library in ANSI C"
   "yaml-cpp:YAML parser and emitter for C++"
   "rapidyaml:Fast YAML parsing and emitting library"
   "plutovg:Tiny 2D vector graphics library"
